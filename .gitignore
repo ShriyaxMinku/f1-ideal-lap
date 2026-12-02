@@ -1,0 +1,16 @@
+# Local Python environment
+.venv/
+
+# FastF1 downloaded data
+cache/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
